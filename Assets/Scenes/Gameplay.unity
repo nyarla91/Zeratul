@@ -14020,7 +14020,7 @@ MonoBehaviour:
   _validationMessage: {fileID: 855361459}
   _rangeVariant:
     _material: {fileID: 2100000, guid: b4f331c798b31d6d5b3ed4792a5fb1b0, type: 2}
-    _color: {r: 1, g: 1, b: 1, a: 0.49019608}
+    _color: {r: 1, g: 1, b: 1, a: 0.19607843}
     _sortingOrder: 1100
     _radiusSource:
       _object: {fileID: 0}
@@ -14028,7 +14028,7 @@ MonoBehaviour:
     _rotationSpeed: 10
   _targetVariant:
     _material: {fileID: 2100000, guid: 6edcedfeb1b99794bb0865f03bcabf59, type: 2}
-    _color: {r: 1, g: 1, b: 1, a: 0.49019608}
+    _color: {r: 1, g: 1, b: 1, a: 0.19607843}
     _sortingOrder: 1100
     _radiusSource:
       _object: {fileID: 0}

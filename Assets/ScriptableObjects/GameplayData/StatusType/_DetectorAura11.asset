@@ -21,7 +21,7 @@ MonoBehaviour:
   _showDurationPriority: 0
   _displayDescription: status-detector-description
   _rendererPrefabs:
-  - {fileID: 1872224104527679214, guid: cc588ba09fb2c154095c1ed36435483c, type: 3}
+  - {fileID: 3529228077050768659, guid: 2c8afe0f1c3b76ae1bf718a31b185684, type: 3}
   _casterType: 0
   _unitEffects:
   - {fileID: 11400000, guid: 757e5c5c3c32a2c4d8331dc66056af68, type: 2}
