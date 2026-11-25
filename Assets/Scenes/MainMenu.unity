@@ -350,6 +350,7 @@ GameObject:
   - component: {fileID: 126403647}
   - component: {fileID: 126403646}
   - component: {fileID: 126403645}
+  - component: {fileID: 126403648}
   m_Layer: 5
   m_Name: Version
   m_TagString: Untagged
@@ -374,7 +375,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 5, y: 5}
-  m_SizeDelta: {x: 200, y: 50}
+  m_SizeDelta: {x: 425.2404, y: 50}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &126403645
 MonoBehaviour:
@@ -398,8 +399,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 0.0.0.0.0.0
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2f4194b71710d41b8b6c13eddf9b07f7, type: 2}
-  m_sharedMaterial: {fileID: 3236779244905840012, guid: 2f4194b71710d41b8b6c13eddf9b07f7, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: c4991b4afe7e08b88a512e81b30b0475, type: 2}
+  m_sharedMaterial: {fileID: 5517839805545203364, guid: c4991b4afe7e08b88a512e81b30b0475, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -489,6 +490,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 126403643}
   m_CullTransparentMesh: 1
+--- !u!114 &126403648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 126403643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
+  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
+  _tmp: {fileID: 126403645}
+  _fontType: 0
 --- !u!1 &240866335
 GameObject:
   m_ObjectHideFlags: 0

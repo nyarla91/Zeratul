@@ -1,4 +1,6 @@
-﻿using UnityEngine;
+﻿using System;
+using TMPro;
+using UnityEngine;
 
 namespace Settings.Localization
 {
@@ -7,7 +9,8 @@ namespace Settings.Localization
     {
         [SerializeField] private LanguageTable[] _tables;
 
-        private LanguageTable CurrentTable => _tables[Language.Current];
+        private LanguageTable CurrentTable =>
+            Application.isEditor && ! Application.isPlaying ? _tables[0] : _tables[Language.Current];
 
         public string Translate(string key)
         {
@@ -30,6 +33,16 @@ namespace Settings.Localization
         {
             foreach (LanguageTable languageTable in _tables)
                 languageTable.GenerateDictionary();
+        }
+
+        public TMP_FontAsset GetFont(FontType fontType)
+        {
+            return fontType switch {
+                FontType.Header => CurrentTable.HeaderFont,
+                FontType.Text => CurrentTable.TextFont,
+                FontType.Number => CurrentTable.NumberFont,
+                _ => throw new ArgumentOutOfRangeException(nameof(fontType), fontType, null)
+            };
         }
     }
 }

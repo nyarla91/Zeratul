@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8558457785746259377}
   - component: {fileID: 4628940222648478073}
   - component: {fileID: 2443189073125964668}
+  - component: {fileID: 2022329205079555787}
   m_Layer: 5
   m_Name: Charges
   m_TagString: Untagged
@@ -152,6 +153,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Gameplay::Gameplay.UI.OrderButtonCharges
   _button: {fileID: 911173194617452567}
   _chargesText: {fileID: 4628940222648478073}
+--- !u!114 &2022329205079555787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 305713766819142799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
+  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
+  _tmp: {fileID: 4628940222648478073}
+  _fontType: 1
 --- !u!1 &349374250408480448
 GameObject:
   m_ObjectHideFlags: 0
@@ -238,6 +254,7 @@ GameObject:
   - component: {fileID: 3728031541606284186}
   - component: {fileID: 2347826544038280655}
   - component: {fileID: 4129540327632799636}
+  - component: {fileID: 6695033791762510411}
   m_Layer: 5
   m_Name: Hotkey
   m_TagString: Untagged
@@ -364,6 +381,21 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6695033791762510411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2349917130445133366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
+  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
+  _tmp: {fileID: 4129540327632799636}
+  _fontType: 1
 --- !u!1 &2574360855437952951
 GameObject:
   m_ObjectHideFlags: 0

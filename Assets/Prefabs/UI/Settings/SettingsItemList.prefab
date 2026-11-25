@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4063600848693585360}
   - component: {fileID: 7627476084338562871}
   - component: {fileID: 3839541300315639012}
+  - component: {fileID: 6991476125878106106}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -137,6 +138,21 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6991476125878106106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6760575660326295276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
+  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
+  _tmp: {fileID: 3839541300315639012}
+  _fontType: 1
 --- !u!1001 &605208304076111055
 PrefabInstance:
   m_ObjectHideFlags: 0

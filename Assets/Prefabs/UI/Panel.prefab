@@ -72,6 +72,7 @@ GameObject:
   - component: {fileID: 1528295636446630315}
   - component: {fileID: 7000459553145314599}
   - component: {fileID: 1764674386777267116}
+  - component: {fileID: 5468121163021891670}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -213,6 +214,21 @@ MonoBehaviour:
   _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
   _tmp: {fileID: 7000459553145314599}
   _text: ui-game-paused
+--- !u!114 &5468121163021891670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7436589278321033002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
+  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
+  _tmp: {fileID: 7000459553145314599}
+  _fontType: 0
 --- !u!1 &9185876283001114569
 GameObject:
   m_ObjectHideFlags: 0

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4844988416043537241}
   - component: {fileID: 8134061332163239467}
   - component: {fileID: 2134391891120168326}
+  - component: {fileID: 25412116786100339}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -153,6 +154,21 @@ MonoBehaviour:
   _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
   _tmp: {fileID: 8134061332163239467}
   _text: ui-settings-fullscreen
+--- !u!114 &25412116786100339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3257057802467055813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
+  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
+  _tmp: {fileID: 8134061332163239467}
+  _fontType: 1
 --- !u!1 &6455897395615024777
 GameObject:
   m_ObjectHideFlags: 0
