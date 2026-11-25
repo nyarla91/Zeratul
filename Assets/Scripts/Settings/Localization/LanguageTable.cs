@@ -1,6 +1,5 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
-using TMPro;
 using UnityEngine;
 
 namespace Settings.Localization
@@ -9,14 +8,7 @@ namespace Settings.Localization
     public class LanguageTable : ScriptableObject
     {
         [SerializeField] private LanguageEntry[] _entries;
-        [SerializeField] private TMP_FontAsset _headerFont;
-        [SerializeField] private TMP_FontAsset _textFont;
-        [SerializeField] private TMP_FontAsset _numberFont;
-
-        public TMP_FontAsset HeaderFont => _headerFont;
-        public TMP_FontAsset TextFont => _textFont;
-        public TMP_FontAsset NumberFont => _numberFont;
-
+        
         private Dictionary<string, LanguageEntry> _tableDictionary;
 
         public void Set(IEnumerable<LanguageEntry> entries)

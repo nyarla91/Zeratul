@@ -254,12 +254,9 @@ MonoBehaviour:
       <stat>[Left Click]</stat> -
       select a target.
 
-      <stat>[Right Click]</stat> - cancel targeting.
 
-
-      Using
-      Hindrance temporarily locks the target preventing it from attacking and using
-      any abilities.'
+      Using Hindrance temporarily locks the target preventing
+      it from attacking and using any abilities.'
   - _key: tutorial-hindrance-2
     _line: 'Hindrance requires energy to use.
 
@@ -528,6 +525,3 @@ MonoBehaviour:
     _line: Kill more Organic enemies (#)
   - _key: message-save-prohibited
     _line: Saving unavailable at the time
-  _headerFont: {fileID: 11400000, guid: c4991b4afe7e08b88a512e81b30b0475, type: 2}
-  _textFont: {fileID: 11400000, guid: 5130e7d7a89133811a01a2a9b9c5878f, type: 2}
-  _numberFont: {fileID: 11400000, guid: c4991b4afe7e08b88a512e81b30b0475, type: 2}

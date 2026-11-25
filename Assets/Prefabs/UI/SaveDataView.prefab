@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 7716180725316003169}
   - component: {fileID: 3840297361267592607}
   - component: {fileID: 3667931366896116021}
-  - component: {fileID: 398598314867105194}
   m_Layer: 5
   m_Name: Meta
   m_TagString: Untagged
@@ -68,8 +67,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 05/05/2026 15:03:58 | Breakout | 0.0.2
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 5130e7d7a89133811a01a2a9b9c5878f, type: 2}
-  m_sharedMaterial: {fileID: 7859957832220256814, guid: 5130e7d7a89133811a01a2a9b9c5878f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 37c469ee6c68b0cefa04ec7284bde3e7, type: 2}
+  m_sharedMaterial: {fileID: 1695653533043268880, guid: 37c469ee6c68b0cefa04ec7284bde3e7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -138,21 +137,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &398598314867105194
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3668917862545134712}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
-  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
-  _tmp: {fileID: 3667931366896116021}
-  _fontType: 1
 --- !u!1 &8168558612791764151
 GameObject:
   m_ObjectHideFlags: 0
@@ -258,7 +242,6 @@ GameObject:
   - component: {fileID: 3164435024853523121}
   - component: {fileID: 6595337194551628492}
   - component: {fileID: 7394858390654908854}
-  - component: {fileID: 8298916763392766571}
   m_Layer: 5
   m_Name: Name
   m_TagString: Untagged
@@ -315,8 +298,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Quick Save 5
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: c4991b4afe7e08b88a512e81b30b0475, type: 2}
-  m_sharedMaterial: {fileID: 5517839805545203364, guid: c4991b4afe7e08b88a512e81b30b0475, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2f4194b71710d41b8b6c13eddf9b07f7, type: 2}
+  m_sharedMaterial: {fileID: 3236779244905840012, guid: 2f4194b71710d41b8b6c13eddf9b07f7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -385,21 +368,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &8298916763392766571
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9084002001089671545}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61f0e1c19fe74d5c805742a29a4e8a96, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Settings::Settings.Localization.TranslatedFont
-  _localizer: {fileID: 11400000, guid: 798e0297f57244c479c9ea24acaf4c9d, type: 2}
-  _tmp: {fileID: 7394858390654908854}
-  _fontType: 0
 --- !u!1001 &3703944418999574607
 PrefabInstance:
   m_ObjectHideFlags: 0
