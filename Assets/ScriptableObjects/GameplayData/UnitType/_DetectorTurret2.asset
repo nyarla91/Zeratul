@@ -59,7 +59,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  _spriteMap: {fileID: 11400000, guid: a96a7ebb929a2ef4c889b2129f734476, type: 2}
+  _spriteMap: {fileID: 11400000, guid: 3294c05cb416555e2a8627fb752ee04d, type: 2}
   _hideOnMinimap: 0
   _aiMap: {fileID: 11400000, guid: c1ffab0ab942f314d857d57c21ed9a2d, type: 2}
   _editorRadius:

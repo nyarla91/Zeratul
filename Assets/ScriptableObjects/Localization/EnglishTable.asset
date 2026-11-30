@@ -74,7 +74,7 @@ MonoBehaviour:
     _line: 'Range: #'
   - _key: ability-stim-description
     _line: Inject yourself with stimulating remedy restoring [hp] hit points and
-      [ep] energy over [duration] s.
+      [ep] energy points over [duration] s.
   - _key: ability-stim-name
     _line: Stim
   - _key: message-save-error
