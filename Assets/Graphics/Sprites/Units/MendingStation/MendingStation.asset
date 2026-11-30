@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43785073b574102b6abd7d7b7a95edd, type: 3}
+  m_Name: MendingStation
+  m_EditorClassIdentifier: Gameplay::Gameplay.Data.UnitSpriteMap
+  _portrait: {fileID: 21300000, guid: 8802599d405a849a7b5360fbcfae6bbc, type: 3}
+  _sprites:
+  - {fileID: 21300000, guid: 8802599d405a849a7b5360fbcfae6bbc, type: 3}
+  - {fileID: 21300000, guid: 262075bb980fbd7588ad8f9d14a2565a, type: 3}
+  - {fileID: 21300000, guid: b46ca70d34f24b330a15d366d4529b1f, type: 3}
+  - {fileID: 21300000, guid: fade7f7f52a0ba561a7e799e3542c31d, type: 3}
+  - {fileID: 21300000, guid: e413ee9947af924afbda3d2fac11df2c, type: 3}
+  - {fileID: 21300000, guid: a9c217a2af98061ccbc77bea1ab5ee48, type: 3}
+  - {fileID: 21300000, guid: a52a8572210d2b2e4a007f7f82e72310, type: 3}
+  - {fileID: 21300000, guid: 6264a93e7082cd798bce568d2ea043a4, type: 3}
+  - {fileID: 21300000, guid: 4fedeab769d544d0aa271baf44418301, type: 3}
+  - {fileID: 21300000, guid: 9c13c6d1f177be23a857cb34d83d6f39, type: 3}
+  - {fileID: 21300000, guid: d986226a86b95fe24a826c13ffb3d7db, type: 3}
+  - {fileID: 21300000, guid: d4acea80bee320a8784a18a8b64d77ed, type: 3}
+  - {fileID: 21300000, guid: a4195f0a9d61b9b31bc2dbcb143690cd, type: 3}
+  - {fileID: 21300000, guid: 34a586fee3b92568b9eb2e621bb6da30, type: 3}
+  - {fileID: 21300000, guid: 5c39abea746632cbeb7000f8c450897e, type: 3}
+  - {fileID: 21300000, guid: 1c686cd906ad07a37a510c5b6b4d5529, type: 3}
+  - {fileID: 21300000, guid: 3b8bc0b3866c31780829fc23b00030e0, type: 3}
+  - {fileID: 21300000, guid: 858e49054a44da9438488b7072fdda11, type: 3}
+  - {fileID: 21300000, guid: 2632c86e373d725c88bc87607c873597, type: 3}
+  - {fileID: 21300000, guid: cb3d34efc4b34050fa692e5c49b55972, type: 3}
+  - {fileID: 21300000, guid: 9e2bba7cb0f2153e0aa87d2351e331fb, type: 3}
+  _animations:
+  - <Name>k__BackingField: mending-station-cleanse
+    <Action>k__BackingField: ability
+    <FrameRate>k__BackingField: 10
+    <Loop>k__BackingField: 1
+    <Frames>k__BackingField:
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 8802599d405a849a7b5360fbcfae6bbc, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 262075bb980fbd7588ad8f9d14a2565a, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: b46ca70d34f24b330a15d366d4529b1f, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: fade7f7f52a0ba561a7e799e3542c31d, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: e413ee9947af924afbda3d2fac11df2c, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: a9c217a2af98061ccbc77bea1ab5ee48, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: a52a8572210d2b2e4a007f7f82e72310, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 6264a93e7082cd798bce568d2ea043a4, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 4fedeab769d544d0aa271baf44418301, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 9c13c6d1f177be23a857cb34d83d6f39, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: d986226a86b95fe24a826c13ffb3d7db, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: d4acea80bee320a8784a18a8b64d77ed, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: a4195f0a9d61b9b31bc2dbcb143690cd, type: 3}
+  - <Name>k__BackingField: mending-station-idle
+    <Action>k__BackingField: idle
+    <FrameRate>k__BackingField: 12
+    <Loop>k__BackingField: 1
+    <Frames>k__BackingField:
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 34a586fee3b92568b9eb2e621bb6da30, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 5c39abea746632cbeb7000f8c450897e, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 1c686cd906ad07a37a510c5b6b4d5529, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 3b8bc0b3866c31780829fc23b00030e0, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 858e49054a44da9438488b7072fdda11, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 2632c86e373d725c88bc87607c873597, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: cb3d34efc4b34050fa692e5c49b55972, type: 3}
+    - <Directions>k__BackingField:
+      - {fileID: 21300000, guid: 9e2bba7cb0f2153e0aa87d2351e331fb, type: 3}
+  _spriteHeight: 0
+  _interactionColliderSize: {x: 1.8, y: 1.6}
+  _interactionColliderOffset: {x: 0, y: 0.4}
