@@ -1,46 +1,58 @@
-using System;
+using _Core;
 using UnityEngine;
 using UnityEngine.UI;
+using Range = _Core.Range;
 
 namespace Gameplay.Units.View
 {
     public class UnitStatView : MonoBehaviour
     {
         [SerializeField] private Image _fill;
-        [SerializeField] private Image _trailFill;
-        [SerializeField] private float _trailSmoothSpeed;
-        [SerializeField] private float _trailAbsoluteSpeed;
-        [SerializeField] private float _trailIncrementDelay;
-        [SerializeField] private float _trailDecrementDelay;
+        [SerializeField] private Image _underlay;
+        [SerializeField] private float _underlayAlpha;
+        [SerializeField] private bool _fadeOutAtFull;
+        [SerializeField] private float _fadeOutDuration;
+        [SerializeField] private float _fadeOutAlpha;
+        [SerializeField] private bool _blinkAtZero;
+        [SerializeField] private Range _blinkAmplitude;
+        [SerializeField] private float _blinkSpeed;
 
-        private float _trailTargetFrame;
         private float _percent;
-        private float _trailPercent;
+        
+        public void SetColor(Color color)
+        {
+            _fill.color = color.WithA(1);
+            _underlay.color = color.WithA(_underlayAlpha);
+        }
 
         public void UpdatePercent(float percent)
         {
-            if (_percent.Equals(percent))
-                return;
-            if (percent > _percent)
-                _trailTargetFrame = Time.time + _trailIncrementDelay;
-            else
-                _trailTargetFrame = Time.time + _trailDecrementDelay;
-            _percent = percent;
+            _percent = Mathf.Clamp(percent, 0, 1);
         }
 
         private void Update()
         {
-            float delta = Mathf.Abs(_percent - _trailPercent);
-            float maxDelta = (delta * _trailSmoothSpeed + _trailAbsoluteSpeed) * Time.deltaTime;
-            
-            if (Time.time >= _trailTargetFrame)
-                _trailPercent = Mathf.MoveTowards(_trailPercent, _percent, maxDelta);
-            
-            _fill.fillAmount = Mathf.Min(_percent, _trailPercent);
-            _trailFill.fillAmount = delta;
-            
-            RectTransform trailRect = _trailFill.transform as RectTransform;
-            trailRect.rotation = Quaternion.Euler(0f, 0f, -Mathf.Min(_percent, _trailPercent) * 360);
+            if (_percent.Equals(1) && _fadeOutAtFull)
+            {
+                _fill.fillAmount = 1;
+                float maxDelta = 1 / _fadeOutDuration * Time.deltaTime;
+                float newAlpha = Mathf.MoveTowards(_fill.color.a, _fadeOutAlpha,  maxDelta);
+                SetFillAlpha(newAlpha);
+                return;
+            }
+            if (_percent.Equals(0) && _blinkAtZero)
+            {
+                _fill.fillAmount = 1;
+                SetFillAlpha(MathExtentions.TimeSin(_blinkAmplitude.Min, _blinkAmplitude.Max, _blinkSpeed));
+                return;
+            }
+            SetFillAlpha(1);
+            _fill.fillAmount = _percent;
+        }
+
+        private void SetFillAlpha(float alpha)
+        {
+            _fill.color = _fill.color.WithA(alpha);
         }
     }
 }

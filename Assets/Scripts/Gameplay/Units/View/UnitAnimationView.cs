@@ -61,8 +61,8 @@ namespace Gameplay.Units.View
             _spriteRenderer.enabled = _unit.IsVisibleToPlayer;
 
             float frameRateScale = _currentAction.Equals("move")
-                ? _unit.Movement.Speed
-                : _currentAction.Equals("attack") ? _unit.Attack.AttackSpeedModifier.Value : 1;
+                ? (_unit.Movement?.Speed ?? 0)
+                : _currentAction.Equals("attack") ? (_unit.Attack?.AttackSpeedModifier.Value ?? 0) : 1;
             _spriteRenderer.sprite = _unit.Type.SpriteMap.GetSprite(_currentAction, _currentActionTime,
                 _unit.Direction.LookAngle, frameRateScale);
             _spriteRenderer.sortingOrder = CalculateSortingOrder();
