@@ -15,10 +15,10 @@ namespace Gameplay.Units.View
                 _unit.Attack.Struck += SpawnHitMarker;
         }
 
-        private void SpawnHitMarker(Unit target)
+        private void SpawnHitMarker(Unit attacker, Unit target)
         {
             HitMarker hitMarker = HitMarkerFactory.Get();
-            hitMarker.InitHit(_unit, target);
+            hitMarker.InitHit(attacker, target);
         }
     }
 }

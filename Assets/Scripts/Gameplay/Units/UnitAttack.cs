@@ -24,7 +24,7 @@ namespace Gameplay.Units
 
         private UnitWeaponType Weapon => UnitType.WeaponType;
         
-        public event Action<Unit> Struck;
+        public event Action<Unit, Unit> Struck;
 
         public UnitAttack(Unit unit, IPauseReadonly tacticalPause, UnitAttackConfig attackConfig, PathfindingConfig pathfindingConfig, OrderErrorConfig errors) : base(unit)
         {
@@ -170,7 +170,7 @@ namespace Gameplay.Units
             {
                 effect?.Apply(Unit, target);
             }
-            Struck?.Invoke(target);
+            Struck?.Invoke(Unit, target);
             if (target.IsDead)
             {
                 StopAttacking();

@@ -12,29 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26f11b68939d426ca2adf462933367a8, type: 3}
   m_Name: _SliceAbility
   m_EditorClassIdentifier: Gameplay::Gameplay.Data.Abilities.AbilityType
-  _isImmediate: 0
-  _windupTime: 13
-  _recoveryTime: 5
-  _cooldown: 450
+  _isImmediate: 1
+  _windupTime: 0
+  _recoveryTime: 0
+  _cooldown: 50
   _cooldownGroup: {fileID: 0}
-  _energyCost: 25
+  _energyCost: 30
   _startingCharges: 0
   _chargesToUse: 0
   _ignoreLock: 0
-  _targetRequirement: 2
-  _maxDistance: 1.5
+  _targetRequirement: 0
+  _maxDistance: 0
   _casterValidators:
-    _unitValidators: []
-  _targetValidators:
     _unitValidators:
-    - {fileID: 11400000, guid: 7f2504c0303dc9d4988ac5e1f940d5b9, type: 2}
-  _casterEffects: []
+    - {fileID: 11400000, guid: a76ea82096f9f5fdfb0f5bfd4526acdf, type: 2}
+  _targetValidators:
+    _unitValidators: []
+  _casterEffects:
+  - {fileID: 11400000, guid: 625354d253369156cbed9ae1777dfcea, type: 2}
   _mustLookAtTarget: 1
-  _unitTargetEffects:
-  - {fileID: 11400000, guid: 5a6db6bfa81845f41b7d8cf004b1bdf6, type: 2}
-  - {fileID: 11400000, guid: 65bce68e228188431a13f665115b5d48, type: 2}
-  - {fileID: 11400000, guid: dd7364b49a5bee5539a92d6458bfa25d, type: 2}
-  - {fileID: 11400000, guid: a3664d73ef9ae7a56bc5975114e78e66, type: 2}
-  - {fileID: 11400000, guid: 40f0c374342ed0038b730f66280401f6, type: 2}
+  _unitTargetEffects: []
   _pointTargetEffects: []
-  _animationAction: attack
+  _animationAction: 

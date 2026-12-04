@@ -113,6 +113,9 @@ namespace Gameplay.Units
             Ability ability = GetAbility(abilityType);
             if (ability == null)
                 return false;
+            if ( ! Unit.Alliance.OwnedByPlayer || ! CheatMenu.IsFreeAbilitiesToggled)
+                if ( ! TrySpendEnergy(abilityType.EnergyCost))
+                    return false;
             CastAbility(ability, OrderTarget.NoTarget);
             return true;
         }

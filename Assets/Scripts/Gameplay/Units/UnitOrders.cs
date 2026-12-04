@@ -18,6 +18,7 @@ namespace Gameplay.Units
     {
         protected override string LoadKey => UnitOrdersSaveSystem.LoadKey;
 
+        private readonly IPauseReadonly _tacticalPause;
         private readonly GameDataRegistry _gameDataRegistry;
         private readonly IGetUnitByIdService _getUnitByIdService;
         
@@ -36,6 +37,7 @@ namespace Gameplay.Units
         
         public UnitOrders(Unit unit, IPauseReadonly tacticalPause, GameDataRegistry gameDataRegistry, IGetUnitByIdService getUnitByIdService) : base(unit)
         {
+            _tacticalPause = tacticalPause;
             _gameDataRegistry = gameDataRegistry;
             _getUnitByIdService = getUnitByIdService;
             
@@ -100,7 +102,7 @@ namespace Gameplay.Units
             
             if ( ! queue)
             {
-                if (order.TryCarryOutImmediately())
+                if (_tacticalPause.IsUnpaused && order.TryCarryOutImmediately())
                     return;
                 ClearAllOrders();
             }

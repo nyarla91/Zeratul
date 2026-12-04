@@ -11,10 +11,10 @@ namespace Gameplay.Schemes.Triggers
         
         protected override void Subscribe(Unit unit)
         {
-            unit.Attack.Struck += (target) =>
+            unit.Attack.Struck += (attacker, target) =>
             {
                 _outTarget?.Set(target);
-                OutAndTrigger(unit);
+                OutAndTrigger(attacker);
             };
         }
 
