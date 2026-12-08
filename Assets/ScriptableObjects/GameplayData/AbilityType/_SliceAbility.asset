@@ -15,9 +15,9 @@ MonoBehaviour:
   _isImmediate: 1
   _windupTime: 0
   _recoveryTime: 0
-  _cooldown: 50
+  _cooldown: 150
   _cooldownGroup: {fileID: 0}
-  _energyCost: 30
+  _energyCost: 35
   _startingCharges: 0
   _chargesToUse: 0
   _ignoreLock: 0
@@ -30,6 +30,7 @@ MonoBehaviour:
     _unitValidators: []
   _casterEffects:
   - {fileID: 11400000, guid: 625354d253369156cbed9ae1777dfcea, type: 2}
+  - {fileID: 11400000, guid: d7bbe242cc021715aaf8f4bd2e261208, type: 2}
   _mustLookAtTarget: 1
   _unitTargetEffects: []
   _pointTargetEffects: []

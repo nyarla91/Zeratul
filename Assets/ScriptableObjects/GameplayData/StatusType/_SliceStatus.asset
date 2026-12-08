@@ -20,7 +20,8 @@ MonoBehaviour:
   _showDuration: 0
   _showDurationPriority: 0
   _displayDescription: status-slice-description
-  _rendererPrefabs: []
+  _rendererPrefabs:
+  - {fileID: 5779088532395649615, guid: 4f9a649e8c7e5111ca6663f9e2088c4e, type: 3}
   _triggerOnce: 1
   _targetEffects:
   - {fileID: 11400000, guid: 5a6db6bfa81845f41b7d8cf004b1bdf6, type: 2}
