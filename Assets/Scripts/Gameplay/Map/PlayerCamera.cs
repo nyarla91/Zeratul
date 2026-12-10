@@ -41,20 +41,19 @@ namespace Gameplay.Map
 
         private void MoveToUnit(Unit unit)
         {
-            MoveTo(unit.Position, false);
+            MoveTo(unit.Position, _moveDuration);
         }
 
-        public void MoveTo(Vector2 position, bool immediately)
+        public void MoveTo(Vector2 position, float duration = 0)
         {
             Vector3 target = position.WithZ(transform.position.z);
             transform.DOKill();
-            immediately = true;
-            if (immediately)
+            if (duration.Equals(0))
             {
                 transform.position = target;
                 return;
             }
-            transform.DOMove(target, _moveDuration);
+            transform.DOMove(target, duration).SetEase(Ease.InOutSine);
             BoundCamera();
         }
         

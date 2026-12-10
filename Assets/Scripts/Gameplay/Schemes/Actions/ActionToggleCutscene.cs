@@ -10,7 +10,7 @@ namespace Gameplay.Schemes.Actions
         
         public override UniTask Act()
         {
-            CutscenePause.ToggleFrom(this);
+            CutscenePause.ToggleFrom(CutscenePause);
             return UniTask.CompletedTask;
         }
 

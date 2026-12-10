@@ -7,6 +7,7 @@ namespace Gameplay.Schemes.Triggers
 {
     public class TriggerFramesElapsed : SchemeTrigger
     {
+        [SerializeField] private int _frameRaw;
         [SerializeField] private SchemeValue<int> _frame;
 
         [Inject] private TacticalPause TacticalPause { get; set; }
@@ -16,14 +17,14 @@ namespace Gameplay.Schemes.Triggers
         {
             Observable.EveryFixedUpdate()
                 .Where(_ => TacticalPause.IsUnpaused)
-                .Where(_ => GameTime.Frame == _frame.Value)
+                .Where(_ => GameTime.Frame == (_frame?.Value ?? _frameRaw))
                 .Take(1)
                 .Subscribe(_ => Trigger());
         }
 
         private void OnValidate()
         {
-            gameObject.name = $"{_frame?.name} frames elapsed";
+            gameObject.name = $"{_frame?.name ?? _frameRaw.ToString()} frames elapsed";
         }
     }
 }

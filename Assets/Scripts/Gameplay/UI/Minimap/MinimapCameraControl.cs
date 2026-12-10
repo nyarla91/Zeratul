@@ -10,6 +10,7 @@ namespace Gameplay.UI.Minimap
     public class MinimapCameraControl : MonoBehaviour
     {
         [SerializeField] private Minimap _minimap;
+        [SerializeField] private float _moveDuration = 0.2f;
      
         [Inject] private PlayerCamera _playerCamera;
         
@@ -20,7 +21,7 @@ namespace Gameplay.UI.Minimap
             Debug.Log(normalizedPosition);
             Vector2 worldPosition = _minimap.MapBounds.PointFromNormalized(normalizedPosition);
             
-            _playerCamera.MoveTo(worldPosition, immediate);
+            _playerCamera.MoveTo(worldPosition, immediate ? 0 : _moveDuration);
         }
     }
 }
