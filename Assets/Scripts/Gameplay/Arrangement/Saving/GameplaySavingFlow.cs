@@ -36,6 +36,7 @@ namespace Gameplay.Arrangement.Saving
         [Inject] private GameFlowController GameFlowController { get; set; }
         [Inject] private SaveFileList SaveFileList { get; set; }
         [Inject] private PlayerInput PlayerInput { get; set; }
+        [Inject] private CutscenePause CutscenePause { get; set; }
         [Inject] private Message Message { get; set; }
 
         private void Awake()
@@ -65,6 +66,8 @@ namespace Gameplay.Arrangement.Saving
 
         public void QuickLoad()
         {
+            if (CutscenePause.IsPaused)
+                return;
             if (SaveFileList.Saves.Length > 0)
                 GameFlowController.StartScenarioFromSaveData(SaveFileList.Saves[0]);
         }

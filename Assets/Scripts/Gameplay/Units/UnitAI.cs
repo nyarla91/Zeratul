@@ -16,6 +16,7 @@ namespace Gameplay.Units
         protected override string LoadKey => UnitAISaveSystem.LoadKey;
 
         private readonly IPauseReadonly _tacticalPause;
+        private readonly CutscenePause _cutscenePause;
         private readonly GameTime _gameTime;
         private readonly UnitAiConfig _config;
         private Vector2 _spawnPoint;
@@ -28,9 +29,10 @@ namespace Gameplay.Units
         public HashSet<Unit> SurroundingUnits { get; } = new();
         public Unit PreferredAttackTarget { get; private set; }
         
-        public UnitAI(Unit unit, IPauseReadonly tacticalPause, GameTime gameTime, UnitAiConfig config, UnitPatrolPath patrolPath) : base(unit)
+        public UnitAI(Unit unit, IPauseReadonly tacticalPause, CutscenePause cutscenePause, GameTime gameTime, UnitAiConfig config, UnitPatrolPath patrolPath) : base(unit)
         {
             _tacticalPause = tacticalPause;
+            _cutscenePause = cutscenePause;
             _gameTime = gameTime;
             _config = config;
             _patrolPath = patrolPath;
@@ -71,7 +73,7 @@ namespace Gameplay.Units
 
         private void IssueOrder()
         {
-            if (Unit.Alliance.OwnedByPlayer)
+            if (Unit.Alliance.OwnedByPlayer || _cutscenePause.IsPaused)
                 return;
 
             if (Threats.Count == 0 && ! UnitType.AIMap.RunWithoutThreats)

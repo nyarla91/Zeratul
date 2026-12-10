@@ -29,8 +29,8 @@ namespace Gameplay.Player
         
         [Inject]
         public PlayerOrderTargeter(PlayerInput input, PlayerMouseTargeting mouseTargeting, PlayerSelection selection,
-            PlayerOrdersDispatcher ordersDispatcher, OrderErrorConfig errors, GamePause gamePause, ClickArea clickArea,
-            Message message, ISettingsReadService settings)
+            PlayerOrdersDispatcher ordersDispatcher, OrderErrorConfig errors, GamePause gamePause, CutscenePause cutscenePause,
+            ClickArea clickArea, Message message, ISettingsReadService settings)
         {
             _input = input;
             _mouseTargeting = mouseTargeting;
@@ -41,6 +41,8 @@ namespace Gameplay.Player
             _clickArea = clickArea;
             _message = message;
             _settings = settings;
+
+            cutscenePause.Paused += CancelTargeting;
 
             Observable.EveryFixedUpdate()
                 .Subscribe(_ => UpdateCurrentTarget());

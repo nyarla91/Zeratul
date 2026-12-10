@@ -31,6 +31,7 @@ namespace Gameplay.Map
         [Inject] private PlayerInput PlayerInput { get; set; }
         [Inject] private PlayerSelection PlayerSelection { get; set; }
         [Inject] private GamePause GamePause { get; set; }
+        [Inject] private CutscenePause CutscenePause { get; set; }
         [Inject] private ISettingsReadService Settings { get; set; }
 
         private void Awake()
@@ -59,7 +60,7 @@ namespace Gameplay.Map
         
         private void Update()
         {
-            if (GamePause.IsPaused)
+            if (GamePause.IsPaused || CutscenePause.IsPaused)
                 return;
 
             IsDragging = PlayerInput.DragCamera.IsHeld;

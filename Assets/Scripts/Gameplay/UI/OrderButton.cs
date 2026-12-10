@@ -47,6 +47,7 @@ namespace Gameplay.UI
         [Inject] private PlayerSelection Selection { get; set; } 
         [Inject] private Tooltip Tooltip { get; set; } 
         [Inject] private GamePause GamePause { get; set; }
+        [Inject] private CutscenePause CutscenePause { get; set; }
         [Inject] private Message Message { get; set; }
         [Inject] private ISettingsReadService Settings { get; set; }
 
@@ -87,7 +88,7 @@ namespace Gameplay.UI
 
         private void HandleActivation()
         {
-            if (GamePause.IsPaused)
+            if (GamePause.IsPaused || CutscenePause.IsPaused)
                 return;
             if (Selection.IsUncontrollableSelected)
                 return;

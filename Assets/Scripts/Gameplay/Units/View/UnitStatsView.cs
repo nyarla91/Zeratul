@@ -3,6 +3,7 @@ using _Core;
 using UniRx;
 using UniRx.Triggers;
 using UnityEngine;
+using Zenject;
 
 namespace Gameplay.Units.View
 {
@@ -25,6 +26,8 @@ namespace Gameplay.Units.View
 
         private RectTransform _canvasRectTransform;
         private Camera _mainCamera;
+        
+        [Inject] private CutscenePause CutscenePause { get; set; }
 
         private void Awake()
         {
@@ -58,7 +61,7 @@ namespace Gameplay.Units.View
             _unit.ObserveEveryValueChanged(u => u.Alliance.CurrentOwner)
                 .Subscribe(UpdateOwnershipColor);
             
-            _unit.ObserveEveryValueChanged(u => u.CanBeTargetedByPlayer)
+            _unit.ObserveEveryValueChanged(u => u.CanBeTargetedByPlayer && CutscenePause.IsUnpaused)
                 .Subscribe(v => _canvas.enabled = v);
 
             _mainCamera.ObserveEveryValueChanged(c => c.orthographicSize)

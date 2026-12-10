@@ -3,6 +3,7 @@ using _Core;
 using UniRx;
 using UniRx.Triggers;
 using UnityEngine;
+using Zenject;
 
 namespace Gameplay.Units.View.StatusRendering
 {
@@ -11,11 +12,14 @@ namespace Gameplay.Units.View.StatusRendering
         [SerializeField] private DisplayBehaviour _playerDisplayBehaviour;
         [SerializeField] private DisplayBehaviour _enemyDisplayBehaviour;
         [SerializeField] private bool _visibleInFogOfWar;
+        [SerializeField] private bool _visibleInCutscene = true;
         [SerializeField] private bool _ignoreCloak;
         [SerializeField] private bool _ignoreLocked;
         [SerializeField] private bool _ignoreSimulation;
         
         public IStatusInfo Status { get; set; }
+        
+        [Inject] private CutscenePause CutscenePause { get; set; }
 
         protected bool IsVisible
         {
@@ -31,7 +35,10 @@ namespace Gameplay.Units.View.StatusRendering
                 
                 if ( ! _visibleInFogOfWar && ! host.IsVisibleToPlayer)
                     return false;
-                
+
+                if ( ! _visibleInCutscene && CutscenePause.IsPaused)
+                    return false;
+
                 if ( ! _ignoreCloak && ! host.CanBeTargetedByPlayer)
                     return false;
                 

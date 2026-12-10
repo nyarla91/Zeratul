@@ -11,6 +11,7 @@ namespace Architecture
         public override void InstallBindings()
         {
             Container.Bind<GamePause>().AsSingle();
+            Container.Bind<CutscenePause>().AsSingle();
             Container.Bind<TacticalPause>().AsSingle();
             Container.Bind<GameTime>().AsSingle();
             Container.BindInterfacesAndSelfTo<UnitPool>().AsSingle();

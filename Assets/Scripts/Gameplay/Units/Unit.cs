@@ -67,6 +67,7 @@ namespace Gameplay.Units
         public int Id { get; private set; }
         
         [Inject] private TacticalPause TacticalPause { get; set; }
+        [Inject] private CutscenePause CutscenePause { get; set; }
         [Inject] private GameTime GameTime { get; set; }
         [Inject] private NodeMap NodeMap { get; set; }
         [Inject] private UnitPool UnitPool { get; set; }
@@ -87,7 +88,7 @@ namespace Gameplay.Units
             Abilities = new UnitAbilities(this, GameTime, TacticalPause, GameDataRegistry);
             
             if (HasLife)
-                Life = new UnitLife(this, GameTime, TacticalPause, UnitPool);
+                Life = new UnitLife(this, GameTime, TacticalPause, CutscenePause, UnitPool);
             
             Alliance = new UnitAlliance(this, spawnInfo?.Owner ?? Owner.Enemy);
             Stagger = new UnitStagger(this, TacticalPause);
@@ -96,9 +97,9 @@ namespace Gameplay.Units
             if (HasSight)
                 Sight = new UnitSight(this, VisionMap);
             
-            Orders = new UnitOrders(this, TacticalPause, GameDataRegistry, UnitPool);
+            Orders = new UnitOrders(this, TacticalPause, CutscenePause, GameDataRegistry, UnitPool);
             Statuses = new UnitStatuses(this, GameTime, TacticalPause, GameDataRegistry, UnitPool);
-            AI = new UnitAI(this, TacticalPause, GameTime, _aiConfig, spawnInfo?.PatrolPath);
+            AI = new UnitAI(this, TacticalPause, CutscenePause, GameTime, _aiConfig, spawnInfo?.PatrolPath);
             Pathing = new UnitPathing(this, _pathfindingConfig, _unitMovementConfig, NodeMap, _rigidbody, _obstacleCollider, _collider);
             
             if (CanAttack)

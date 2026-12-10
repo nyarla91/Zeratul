@@ -13,6 +13,7 @@ namespace Gameplay.Units
         protected override string LoadKey => UnitLifeSaveSystem.LoadKey;
 
         private readonly GameTime _gameTime;
+        private readonly CutscenePause _cutscenePause;
         private readonly IGetUnitByIdService _getUnitByIdService;
         private float _hitPoints;
         private float _shieldPoints;
@@ -41,9 +42,10 @@ namespace Gameplay.Units
         public event Action<int> HitPointsLost;
         public event Action<int> ShieldPointsLost;
 
-        public UnitLife(Unit unit, GameTime gameTime, IPauseReadonly tacticalPause, IGetUnitByIdService getUnitByIdService) : base(unit)
+        public UnitLife(Unit unit, GameTime gameTime, IPauseReadonly tacticalPause, CutscenePause cutscenePause, IGetUnitByIdService getUnitByIdService) : base(unit)
         {
             _gameTime = gameTime;
+            _cutscenePause = cutscenePause;
             _getUnitByIdService = getUnitByIdService;
             _hitPoints = MaxHitPoints;
             _shieldPoints = MaxShieldPoints;
@@ -70,7 +72,7 @@ namespace Gameplay.Units
 
         public void TakeDamage(int damage, DamageType damageType, Unit damageDealer)
         {
-            if (Unit.IsDead || damage <= 0)
+            if (_cutscenePause.IsPaused || Unit.IsDead || damage <= 0)
                 return;
             if (Unit.Alliance.OwnedByPlayer && CheatMenu.IsInvulnerableToggled)
                 return;

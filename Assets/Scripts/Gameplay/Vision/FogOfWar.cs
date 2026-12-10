@@ -42,6 +42,7 @@ namespace Gameplay.Vision
 
         [Inject] private VisionMap VisionMap { get; set; }
         [Inject] private PlayerSelection Selection { get; set; }
+        [Inject] private CutscenePause CutscenePause { get; set; }
 
         private void Awake()
         {
@@ -144,11 +145,12 @@ namespace Gameplay.Vision
                     {
                         if (IsPointInBounds(point, playerBounds) && IsPointVisible(point, playerVision))
                         {
-                            if (DisplayEnemyVision && highlightedEnemyVision.IsPointVisible(point))
-                                return FogOfWarCell.EnemyHighlighted;
-                            if (DisplayEnemyVision && IsPointVisible(point, enemyVision))
-                                return FogOfWarCell.EnemyRevealed;
-                            return FogOfWarCell.Revealed;
+                            return (DisplayEnemyVision && CutscenePause.IsUnpaused) switch
+                            {
+                                true when highlightedEnemyVision.IsPointVisible(point) => FogOfWarCell.EnemyHighlighted,
+                                true when IsPointVisible(point, enemyVision) => FogOfWarCell.EnemyRevealed,
+                                _ => FogOfWarCell.Revealed
+                            };
                         }
                         return FogOfWarCell.Hidden;
                     }

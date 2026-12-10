@@ -20,6 +20,9 @@ namespace Gameplay.Units.View
         [SerializeField] private Material _selectedNeutralMaterial;
         [SerializeField] private Material _selectedEnemyMaterial;
         [SerializeField] private Material _highlightedMaterial;
+        [SerializeField] private Material _noOutlineMaterial;
+
+        [Inject] private CutscenePause CutscenePause { get; set; }
 
         [Inject] private PlayerSelection Selection { get; set; }
 
@@ -33,7 +36,9 @@ namespace Gameplay.Units.View
         {
             _overlaySpriteRenderer.enabled = _unit.IsVisibleToPlayer;
             _overlaySpriteRenderer.sprite = _mainSpriteRenderer.sprite;
-            if (_unit.IsHighlighted)
+            if (CutscenePause.IsPaused)
+                _overlaySpriteRenderer.material = _noOutlineMaterial;
+            else if (_unit.IsHighlighted)
                 _overlaySpriteRenderer.material = _highlightedMaterial;
             else
             {

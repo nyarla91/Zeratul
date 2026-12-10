@@ -23,9 +23,10 @@ namespace Gameplay.Player
         public float ZoomDelta => _actions.General.ZoomDelta.ReadValue<float>();
 
         [Inject]
-        public PlayerInput(GamePause pause, ScenarioCompletion scenarioCompletion)
+        public PlayerInput(GamePause systemPause, CutscenePause cutscenePause, ScenarioCompletion scenarioCompletion)
         {
             _actions = new InputActions();
+            IPauseReadonly[] pause = { systemPause, cutscenePause };
             SelectMultiple = new InputBinding(_actions.General.SelectMultiple, pause);
             QueueOrder = new InputBinding(_actions.General.QueueOrder, pause);
             DragCamera = new InputBinding(_actions.General.DragCamera, pause);

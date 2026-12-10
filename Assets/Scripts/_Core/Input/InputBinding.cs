@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Linq;
 using _Core.Pause;
 using UnityEngine.InputSystem;
 
@@ -10,15 +11,16 @@ namespace _Core.Input
         
         private readonly InputAction _action;
 
-        private readonly IPauseReadonly _pause;
+        private readonly IPauseReadonly[] _pause;
         
         public bool IsHeld { get; private set; }
+        private bool IsPaused => _pause?.Any(p => p.IsPaused) ?? false;
 
         public event Action Pressed;
         public event Action Released;
         public event Action Performed;
 
-        public InputBinding(InputAction action, IPauseReadonly pause = null, bool holdOnPerform = false)
+        public InputBinding(InputAction action, IPauseReadonly[] pause = null, bool holdOnPerform = false)
         {
             _pause = pause;
             _action = action;
@@ -30,7 +32,7 @@ namespace _Core.Input
 
         private void OnPress(InputAction.CallbackContext obj)
         {
-            if (_pause?.IsPaused ?? false)
+            if (_pause?.Any(p => p.IsPaused) ?? false)
                 return;
             if  ( ! _holdOnPerform)
                 IsHeld = true;
@@ -39,7 +41,7 @@ namespace _Core.Input
 
         private void OnPerform(InputAction.CallbackContext obj)
         {
-            if (_pause?.IsPaused ?? false)
+            if (IsPaused)
                 return;
             if  (_holdOnPerform)
                 IsHeld = true;
@@ -49,7 +51,7 @@ namespace _Core.Input
         private void OnRelease(InputAction.CallbackContext obj)
         {
             IsHeld = false;
-            if (_pause?.IsPaused ?? false)
+            if (IsPaused)
                 return;
             Released?.Invoke();
         }

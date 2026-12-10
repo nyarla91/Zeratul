@@ -26,6 +26,7 @@ namespace Gameplay.Cheats
         [Inject] private GamePause GamePause { get; set; }
         [Inject] private PlayerControlResources PlayerControlResources { get; set; }
         [Inject] private UnitPool UnitPool { get; set; }
+        [Inject] private CutscenePause CutscenePause { get; set; }
 
         private void OnGUI()
         {
@@ -88,8 +89,11 @@ namespace Gameplay.Cheats
             IsFreeAbilitiesToggled = GUILayout.Toggle(IsFreeAbilitiesToggled, "Free abilities");
             IsEagleVisionToggled = GUILayout.Toggle(IsEagleVisionToggled, "Eagle vision");
                 
+            if (GUILayout.Button("Toggle Cutscene"))
+                CutscenePause.ToggleFrom(this);
+            
             GUILayout.EndScrollView();
-
+            
             if (GUILayout.Button("Close"))
                 Close();
 

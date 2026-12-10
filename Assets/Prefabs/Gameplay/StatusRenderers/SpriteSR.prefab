@@ -108,6 +108,7 @@ MonoBehaviour:
   _playerDisplayBehaviour: 0
   _enemyDisplayBehaviour: 0
   _visibleInFogOfWar: 0
+  _visibleInCutscene: 0
   _ignoreCloak: 0
   _ignoreLocked: 0
   _ignoreSimulation: 0

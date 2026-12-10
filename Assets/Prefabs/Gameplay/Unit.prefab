@@ -354,6 +354,7 @@ MonoBehaviour:
   _selectedNeutralMaterial: {fileID: 2100000, guid: 3eb7b1fba29f156449c7afd7eb6d0017, type: 2}
   _selectedEnemyMaterial: {fileID: 2100000, guid: 90014f5d1b592dc49a7d0cdadd55134f, type: 2}
   _highlightedMaterial: {fileID: 2100000, guid: 5eebf97e1b29d7342910801620660b90, type: 2}
+  _noOutlineMaterial: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
 --- !u!1 &1758616774058379013
 GameObject:
   m_ObjectHideFlags: 0

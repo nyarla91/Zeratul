@@ -35,11 +35,13 @@ namespace Gameplay.Units
         public event Action<Order> CurrentOrderUpdated;
         public event Action<string> OrderCancelled;
         
-        public UnitOrders(Unit unit, IPauseReadonly tacticalPause, GameDataRegistry gameDataRegistry, IGetUnitByIdService getUnitByIdService) : base(unit)
+        public UnitOrders(Unit unit, IPauseReadonly tacticalPause, CutscenePause cutscenePause, GameDataRegistry gameDataRegistry, IGetUnitByIdService getUnitByIdService) : base(unit)
         {
             _tacticalPause = tacticalPause;
             _gameDataRegistry = gameDataRegistry;
             _getUnitByIdService = getUnitByIdService;
+
+            cutscenePause.Paused += ClearAllOrders;
             
             Unit.FixedUpdateAsObservable()
                 .Where(_ => tacticalPause.IsUnpaused)

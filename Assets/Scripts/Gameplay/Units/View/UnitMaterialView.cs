@@ -1,5 +1,6 @@
 using _Core;
 using UnityEngine;
+using Zenject;
 
 namespace Gameplay.Units.View
 {
@@ -11,7 +12,7 @@ namespace Gameplay.Units.View
         [SerializeField] private Material _cloakedMaterial;
         [SerializeField] private Material _cloakedEnemyMaterial;
         [SerializeField] private Material _detectedCloakedMaterial;
-
+        
         private void Update()
         {
             _spriteRenderer.material = GetMaterial();
