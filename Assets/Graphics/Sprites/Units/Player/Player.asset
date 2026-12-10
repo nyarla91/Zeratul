@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a43785073b574102b6abd7d7b7a95edd, type: 3}
   m_Name: Player
   m_EditorClassIdentifier: Gameplay::Gameplay.Data.Units.UnitSpriteMap
-  _portrait: {fileID: 21300000, guid: 691ecfaf9f9bd214aa8a2db0466da611, type: 3}
+  _portrait: {fileID: 21300000, guid: 2ae5e257bddf2b5c7ae38806ff882573, type: 3}
   _sprites:
   - {fileID: 21300000, guid: 7cd230495ccad07e6bbadd3cb7462a96, type: 3}
   - {fileID: 21300000, guid: d911244e452e3ae6da47d004be146fa3, type: 3}

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a43785073b574102b6abd7d7b7a95edd, type: 3}
   m_Name: AttackTurret
   m_EditorClassIdentifier: Gameplay::Gameplay.Data.UnitSpriteMap
-  _portrait: {fileID: 21300000, guid: fa01bdd437b30d34fa65b579c3a9ea44, type: 3}
+  _portrait: {fileID: 21300000, guid: 9fb1e803614608267a718d3439a7e60e, type: 3}
   _sprites:
   - {fileID: 21300000, guid: 9e6613c9c76fcfb4ba11e54a2454c2f4, type: 3}
   - {fileID: 21300000, guid: 0646d385d063ed4f4b6bd50a8e1f67d8, type: 3}

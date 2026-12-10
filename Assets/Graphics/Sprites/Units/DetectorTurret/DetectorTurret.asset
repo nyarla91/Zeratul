@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a43785073b574102b6abd7d7b7a95edd, type: 3}
   m_Name: DetectorTurret
   m_EditorClassIdentifier: Gameplay::Gameplay.Data.UnitSpriteMap
-  _portrait: {fileID: 21300000, guid: 74230b68df40de54da991ec458c9adb8, type: 3}
+  _portrait: {fileID: 21300000, guid: 4b4ef70a9748eb1c680de524c308771d, type: 3}
   _sprites:
   - {fileID: 21300000, guid: 10f1681e57a63506989f826d8a4ab301, type: 3}
   - {fileID: 21300000, guid: 9bfc491cc351f6a3985481ba62aabc66, type: 3}
